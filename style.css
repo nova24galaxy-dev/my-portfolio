@@ -850,3 +850,13 @@ body::before {
     font-size: 12px;
     font-style: italic;
 }
+/* CONTACT BUTTONS */
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
