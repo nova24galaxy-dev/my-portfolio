@@ -772,3 +772,81 @@ body::before {
     background: rgba(55, 42, 85, 0.65);
     border-color: #a78bfa;
 }
+/* ========================================
+   PREMIUM PROJECT CARDS
+======================================== */
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.project-number {
+    color: var(--purple);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.project-status {
+    font-size: 11px;
+    color: #7de0b0;
+    background: rgba(125, 224, 176, 0.10);
+    border: 1px solid rgba(125, 224, 176, 0.2);
+    padding: 5px 11px;
+    border-radius: 20px;
+}
+
+.project-status.practice {
+    color: #c4b5fd;
+    background: rgba(167, 139, 250, 0.12);
+    border-color: rgba(167, 139, 250, 0.25);
+}
+
+.project-status.upcoming {
+    color: #ffc45c;
+    background: rgba(255, 196, 92, 0.10);
+    border-color: rgba(255, 196, 92, 0.2);
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.tech-stack span {
+    background: rgba(139, 92, 246, 0.13);
+    color: var(--light-purple);
+    border: 1px solid rgba(167, 139, 250, 0.15);
+    padding: 6px 11px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+.project-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #100c1c;
+    background: linear-gradient(135deg, #c4b5fd, #8b5cf6);
+    padding: 10px 18px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+
+.project-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(139, 92, 246, 0.3);
+}
+
+.project-note {
+    display: inline-block;
+    color: #9995aa;
+    font-size: 12px;
+    font-style: italic;
+}
